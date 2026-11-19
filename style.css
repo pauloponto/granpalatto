@@ -729,3 +729,14 @@ h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.04}
 .fl-badge{position:absolute;left:8px;top:8px;background:var(--pink);color:#fff;font-style:normal;font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:999px;line-height:1.2}
 .fl-tag{display:inline-block;vertical-align:2px;margin-left:6px;background:var(--pink);color:#fff;font-style:normal;font-size:.58rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 7px;border-radius:999px;line-height:1.2}
 #i-list li.is-new{box-shadow:inset 0 0 0 1.5px var(--pink)}
+#i-list li.i-all{grid-column:1/-1;background:none;padding:6px 0 0;box-shadow:none}
+#i-list li.i-all .btn{width:100%;justify-content:center}
+/* início: o bloco rosa cabe inteiro na primeira tela */
+@media (min-width:721px){
+  .hero{min-height:0;height:clamp(440px,calc(100svh - 104px),620px);align-items:center}
+  .hero .wrap{padding-block:clamp(24px,4vh,48px)}
+  .hero h1{font-size:clamp(2.2rem,min(4.6vw,6.6vh),4.2rem);max-width:13ch}
+  .hero .eyebrow{margin-bottom:clamp(8px,1.6vh,16px)}
+  .hero p{margin:clamp(10px,2vh,18px) 0 clamp(16px,3vh,28px)}
+}
+@media (max-width:720px){.hero .wrap{padding-bottom:28px}}
