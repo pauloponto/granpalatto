@@ -727,3 +727,5 @@ h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.04}
 @media (max-width:720px){.rt-lb text{font-size:13px}.rt-lb tspan{font-size:11.5px}.rt-st{font-size:12px}.rt-story p{font-size:1rem}}
 .flavor .soft{position:relative}
 .fl-badge{position:absolute;left:8px;top:8px;background:var(--pink);color:#fff;font-style:normal;font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:999px;line-height:1.2}
+.fl-tag{display:inline-block;vertical-align:2px;margin-left:6px;background:var(--pink);color:#fff;font-style:normal;font-size:.58rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 7px;border-radius:999px;line-height:1.2}
+#i-list li.is-new{box-shadow:inset 0 0 0 1.5px var(--pink)}
