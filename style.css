@@ -739,5 +739,5 @@ h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.04}
   .hero .eyebrow{margin-bottom:clamp(8px,1.6vh,16px)}
   .hero p{margin:clamp(10px,2vh,18px) 0 clamp(16px,3vh,28px)}
 }
-@media (max-width:720px){.hero .wrap{padding-bottom:28px}}
 .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none}
+@media (max-width:720px){.hero{min-height:clamp(500px,72svh,640px)}}
